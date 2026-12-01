@@ -13,6 +13,16 @@
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
 </style>
+<link rel='stylesheet' id='dashicons-css' href='../wp-includes/css/dashicons.min.css%3Fver=7.0.9.css' media='all' />
+<link rel='stylesheet' id='admin-bar-css' href='../wp-includes/css/admin-bar.min.css%3Fver=7.0.9.css' media='all' />
+<style id="admin-bar-inline-css">
+
+		@media screen { html { margin-top: 32px !important; } }
+		@media screen and ( max-width: 782px ) { html { margin-top: 46px !important; } }
+	
+@media print { #wpadminbar { display:none; } }
+/*# sourceURL=admin-bar-inline-css */
+</style>
 <style id="wp-block-site-title-inline-css">
 .wp-block-site-title{box-sizing:border-box}.wp-block-site-title :where(a){color:inherit;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-decoration:inherit}
 /*# sourceURL=https://grad-union.mit.edu/wp-includes/blocks/site-title/style.min.css */
@@ -451,7 +461,7 @@ var ajaxurl = 'https://grad-union.mit.edu/wp-admin/admin-ajax.php';
                 }
 
 				var xhr = new XMLHttpRequest();
-				var nonce = 'f5a5b49b28';
+				var nonce = 'f1fe578220';
 				var jQueryFunctions = [
 					'andSelf',
 					'browser',
@@ -503,17 +513,7 @@ var ajaxurl = 'https://grad-union.mit.edu/wp-admin/admin-ajax.php';
 			}
         </script>
 
-		<style type="text/css" id="branda-admin-bar">
-#wpadminbar 			.ub_admin_bar_image{
-				max-width: 100%;
-				max-height: 28px;
-				padding: 2px 0;
-			}
-			#wpadminbar .ub-menu-item.dashicons {
-				font-family: dashicons;
-				top: 2px;
-			}
-</style><script id="wp-importmap" type="importmap">
+		<script id="wp-importmap" type="importmap">
 {"imports":{"@wordpress/interactivity":"https://grad-union.mit.edu/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9"}}
 </script>
 <link rel="modulepreload" href="../wp-includes/js/dist/script-modules/interactivity/index.min.js%3Fver=6a43cba92ed701f32cd9" id="@wordpress/interactivity-js-modulepreload" fetchpriority="low">
@@ -532,6 +532,17 @@ var ajaxurl = 'https://grad-union.mit.edu/wp-admin/admin-ajax.php';
 /* <![CDATA[ */
 img.latex { vertical-align: middle; border: none; }
 /* ]]> */
+</style>
+<style type="text/css" id="branda-admin-bar">
+#wpadminbar 			.ub_admin_bar_image{
+				max-width: 100%;
+				max-height: 28px;
+				padding: 2px 0;
+			}
+			#wpadminbar .ub-menu-item.dashicons {
+				font-family: dashicons;
+				top: 2px;
+			}
 </style>
 <style class="wp-fonts-local">
 @font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:fallback;src:url('../wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2') format('woff2');}
@@ -562,8 +573,13 @@ img.latex { vertical-align: middle; border: none; }
 <meta name="msapplication-TileImage" content="https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/f/2064/files/2025/12/favicon-whiteM-512x512-1-300x300.png" />
 </head>
 
-<body class="wp-singular page-template-default page page-id-824 wp-custom-logo wp-embed-responsive wp-theme-twentytwentyfive">
+<body class="wp-singular page-template-default page page-id-824 admin-bar no-customize-support wp-custom-logo wp-embed-responsive wp-theme-twentytwentyfive">
+		<div id="wpadminbar" class="nojq nojs">
+						<div class="quicklinks" id="wp-toolbar" role="navigation" aria-label="Toolbar">
+				<ul role='menu' id='wp-admin-bar-top-secondary' class="ab-top-secondary ab-top-menu"><li role='group' id='wp-admin-bar-search' class="admin-bar-search"><div class="ab-item ab-empty-item" tabindex="-1" role="menuitem"><form action="../index.html" method="get" id="adminbarsearch"><input class="adminbar-input" name="s" id="adminbar-search" type="text" value="" maxlength="150" /><label for="adminbar-search" class="screen-reader-text">Search</label><input type="submit" class="adminbar-button" value="Search" /></form></div></li></ul>			</div>
+		</div>
 
+		
 <a class="skip-link screen-reader-text" id="wp-skip-link" href="index.html#wp--skip-link--target">Skip to content</a><div class="wp-site-blocks"><header class="wp-block-template-part">
 <div class="wp-block-group alignfull has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
 <div class="wp-block-group alignfull is-layout-flow wp-block-group-is-layout-flow">
@@ -739,6 +755,8 @@ img.latex { vertical-align: middle; border: none; }
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/files/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/twentytwentyfive/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
 <script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/navigation/view-js-module" src="../wp-includes/js/dist/script-modules/block-library/navigation/view.min.js%3Fver=96a846e1d7b789c39ab9" type="module"></script>
+<script id="hoverintent-js-js" src="../wp-includes/js/hoverintent-js.min.js%3Fver=2.2.1"></script>
+<script id="admin-bar-js" src="../wp-includes/js/admin-bar.min.js%3Fver=7.0.9"></script>
 <script id="blog_templates_front-js-extra">
 var blog_templates_params = {"type":"screenshot_plus"};
 //# sourceURL=blog_templates_front-js-extra
