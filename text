@@ -9717,90 +9717,252 @@ References
   25. https://accessibility.mit.edu/
   26. http://web.mit.edu/
 ./grad-union.mit.edu/overview/index.html
-Link: [1]Graduate Student Unionization >> Feed (alternate)
-Link: [2]Graduate Student Unionization >> Comments Feed (alternate)
-Link: [3]oEmbed (JSON) (alternate)
-Link: [4]oEmbed (XML) (alternate)
-Link: [5]https://api.w.org/
-Link: [6]JSON (alternate)
-Link: [7]RSD (EditURI)
-Link: [8]canonical
-Link: [9]shortlink
-Link: [10]modulepreload
-[11]Skip to content
+Link: [1]profile
+Link: [2]dns-prefetch
+Link: [3]MIT Sites >> Feed (alternate)
+Link: [4]MIT Sites >> Comments Feed (alternate)
+Link: [5]oEmbed (JSON) (alternate)
+Link: [6]oEmbed (XML) (alternate)
+Link: [7]https://api.w.org/
+Link: [8]JSON (alternate)
+Link: [9]RSD (EditURI)
+Link: [10]canonical
+Link: [11]shortlink
+[12]Skip to content
+[13]MIT Logo
+[14]MIT Sites
+  * [15]MIT Sites
+  * [16]FAQ
+  * [17]Request a CampusPress Site
+  * [18]Search Toggle search interface
+  * [19]Menu Toggle extended navigation
 
-[12]Graduate Student Unionization
+MIT Sites Web Hosting Service
 
-[13]Logo
-  [14]Overview
-  [15]Community Updates
-  [16]Negotiation Updates
-  [17]FAQ
-     [18]Background FAQ
-     [19]Union FAQ
-  [20]Bargaining Team
+[20]Request A site
 
-                                    Overview
+Welcome to MIT Sites, a platform where MIT faculty, staff and students can
+create department, research and personal websites. MIT Sites is powered by
+[21]CampusPress using the [22]WordPress framework.
 
-[21]Home / Overview
+Templates
 
-MIT's principles guiding the negotiations include:
+We currently offer seven flexible templates:
 
-  * Fulfilling our responsibility to serve the entire community, understanding
-    implications on overall enterprise, including all graduate students and
-    undergraduate students
-  * Ensuring students have flexibility to make their own choices -- avoiding
-    unnecessary mandates, including union membership
-  * Refraining from bargaining on academic matters
-  * Protecting the effectiveness of the research and discovery enterprise
-  * Protecting the unique nature of teacher-learner relationship
-  * Ensuring the Institute remains competitive and continues to attract top
-    talent
-  * Ensuring equity with respect to our other employees
-  * Ensuring fiscal responsibility for this generation at MIT and future
-    generations
+[23][IMG]
 
-General Inquiries: [22]gradunionquestions@mit.edu
+    DLCI Template
 
-[23]Accessibility
+This site template uses the Kadence theme and is set up for DLCIs, though it can
+be adapted for any website. Pages are easily customizable using Gutenberg
+blocks, with site-wide settings adjustable through Appearance > Customizer. The
+template includes three MIT plugins: Font Manager, People, and Publications.
+People and Publications can be used independently or together to link people to
+publications and display them across the site.
 
-[24]Privacy
+[24]Preview the DLCI template
 
-[25]MIT logo
+    Events Template
+
+This site template uses the Kadence theme and is set up for event hosting,
+though it can be adapted for any website. Pages are easily customizable using
+Gutenberg blocks, with site-wide settings adjustable through Appearance >
+Customizer. The template includes three MIT plugins: Font Manager, People, and
+Publications. People and Publications can be used independently or together to
+link people to publications and display them across the site.
+
+[25]Preview the Events Template
+[26][IMG]
+[27][IMG]
+
+    Basic Site Template
+
+This bare-bones template features MIT branding on top of the Twenty Twenty-Five
+WordPress theme.
+
+[28]Preview the basic template
+
+    DLC Site Template
+
+Showcase the work and people in your department, lab or center. This template
+includes initial pages to describe your organization's mission, post news items,
+highlight upcoming events, and list academic publications.
+
+[29]Preview the DLC Template
+[30][IMG]
+[31][IMG]
+
+    Portfolio Site Template
+
+Showcase your academic interests and projects. This simple template includes
+pages to describe your projects.
+
+[32]Preview the portfolio template
+
+    CV Site Template
+
+Highlight your professional accomplishments. This template includes initial
+pages for describing the courses you teach and a blog section. It also comes
+with the Publications plugin enabled, so you can generate a searchable database
+of your published research.
+
+[33]Preview the CV Template
+[34][IMG]
+[35][IMG]
+
+    Student Group Template
+
+Share information about your student group. This template includes initial pages
+where you can describe your organization's mission, showcase upcoming events,
+and share resources with the community.
+
+[36]Preview the Student group template
+
+*Only MIT student groups sponsored through formal channels (those that request
+and receive written approval to be sponsored by a department, laboratory, or
+center) or clubs recognized by the Association of Student Activities are
+authorized to use the MIT name and logo for club-related purposes.
+
+Questions about choosing the right template for your website? Please reach out
+to [37]campuspress-support@mit.edu.
+
+Get Started
+
+[38][IMG]
+
+    Request a CampusPress site
+
+Your URL will be sites.mit.edu/sitename
+
+[39][IMG]
+
+    Read the MIT Sites terms of service
+
+The terms of service are found [40]here.
+
+[41][IMG]
+
+    Watch CampusPress training videos
+
+Learn how to use WordPress with [42]video instruction from CampusPress.
+
+Get support
+
+CampusPress provides direct customer support. If you have questions about
+creating and managing your site, please log a support request with the
+[43]CampusPress Help Desk.
+
+      CampusPress Support
+
+[44]CampusPress Documentation
+
+[45]CampusPress Help Desk
+
+[46]Supported WordPress Plugins
+
+[47]CampusPress Training Videos
+
+[48]"WordPress: Essential Training" LinkedIn Learning Course
+
+[49]"WordPress: Mastering Full Site Editing" LinkedIn Learning Course
+
+      MIT Branding And Communications
+
+[50]Custom MIT Domain Names
+
+[51]MIT Accessibility Requirements
+
+[52]MIT Brand Guide
+
+[53]MIT Branding Resources
+
+[54]Terms of Service
+
+[55]Frequently Asked questions
+
+[56]MIT Logo
 
 Massachusetts Institute of Technology
-
 77 Massachusetts Avenue, Cambridge, MA, USA
+
+[57]Accessibility
+
+[58]close menu
+  * [59]MIT Sites
+  * [60]FAQ
+  * [61]Request a CampusPress Site
+[62]close search
+Search
+[63]_____________________ [64]Search Site
 
 References
 
    Visible links
-   1. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/feed/index.html
-   2. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/comments/feed/index.html
-   3. https://grad-union.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrad-union.mit.edu%2Foverview%2F
-   4. https://grad-union.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrad-union.mit.edu%2Foverview%2F&format=xml
-   5. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/wp-json/index.html
-   6. https://grad-union.mit.edu/wp-json/wp/v2/pages/30
-   7. https://grad-union.mit.edu/xmlrpc.php?rsd
-   8. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html
-   9. https://grad-union.mit.edu/?p=30
-  10. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/wp-includes/js/dist/script-modules/interactivity/index.min.js%3Fver=6a43cba92ed701f32cd9
-  11. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html#wp--skip-link--target
-  12. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/index.html
-  13. https://web.mit.edu/
-  14. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html
-  15. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/community-updates/index.html
-  16. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/negotiation-updates/index.html
-  17. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html#
-  18. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/background-faq/index.html
-  19. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/union-faq/index.html
-  20. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/bargaining-team/index.html
-  21. Go to Graduate Student Unionization.
-	file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/index.html
-  22. mailto:gradunionquestions@mit.edu%c2%a0
-  23. https://www.mit.edu/accessibility/
-  24. https://www.mit.edu/privacy/
-  25. https://web.mit.edu/
+   1. http://gmpg.org/xfn/11
+   2. https://fonts.googleapis.com/
+   3. https://sites.mit.edu/feed/
+   4. https://sites.mit.edu/comments/feed/
+   5. https://sites.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fsites.mit.edu%2F
+   6. https://sites.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fsites.mit.edu%2F&format=xml
+   7. https://sites.mit.edu/wp-json/
+   8. https://sites.mit.edu/wp-json/wp/v2/pages/252
+   9. https://sites.mit.edu/xmlrpc.php?rsd
+  10. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html
+  11. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html
+  12. file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html#content
+  13. https://www.mit.edu/
+  14. MIT Sites
+	file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html
+  15. MIT Sites
+	file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html
+  16. FAQ
+	https://sites.mit.edu/frequently-asked-questions/
+  17. Request a CampusPress Site
+	https://sites.mit.edu/?join-network=1
+  20. https://sites.mit.edu/?join-network=1
+  21. https://campuspress.com/
+  22. https://wordpress.com/
+  23. https://sites-dev.mit.edu/kadence-theme-2/
+  24. https://sites.mit.edu/kadence-theme-2/
+  25. https://sites.mit.edu/kadence-theme/
+  26. https://sites-dev.mit.edu/kadence-theme/
+  27. https://sites.mit.edu/basic-template2
+  28. https://sites.mit.edu/basic-template2
+  29. https://sites.mit.edu/dlc-template-6
+  30. https://sites.mit.edu/dlc-template-6
+  31. https://sites.mit.edu/portfolio-template3
+  32. https://sites.mit.edu/portfolio-template3
+  33. https://sites.mit.edu/cv-template4
+  34. https://sites.mit.edu/cv-template4
+  35. https://sites.mit.edu/student-template2
+  36. https://sites.mit.edu/student-template2
+  37. mailto:campuspress-support@mit.edu
+  38. https://sites.mit.edu/files/2023/10/1.png
+  39. https://sites.mit.edu/files/2023/10/2.png
+  40. https://sites.mit.edu/terms-of-service
+  41. https://sites.mit.edu/files/2023/10/3.png
+  42. https://docs.campuspress.com/en/articles/797-introduction-to-the-block-editor
+  43. https://campuspress.com/docs/support-ticket/
+  44. https://docs.campuspress.com/en?_ga=2.235967746.207779915.1682514370-471201922.1663096672&_gl=1*1x160m3*_ga*NDcxMjAxOTIyLjE2NjMwOTY2NzI.*_ga_1NSZV3LSGV*MTY4MjUxNDM3MC40LjEuMTY4MjUxNTUwNS4wLjAuMA..
+  45. https://campuspress.com/docs/support-ticket/
+  46. https://campuspress.com/plugin-list/
+  47. https://docs.campuspress.com/en/articles/797-introduction-to-the-block-editor
+  48. https://www.linkedin.com/learning/wordpress-essential-training-24651128
+  49. https://www.linkedin.com/learning/wordpress-mastering-full-site-editing
+  50. https://sites.mit.edu/custom-domain-names/
+  51. https://accessibility.mit.edu/
+  52. https://brand.mit.edu/
+  53. https://ci.mit.edu/resources/branding
+  54. https://sites.mit.edu/terms-of-service
+  55. https://sites.mit.edu/frequently-asked-questions
+  56. https://www.mit.edu/
+  57. https://accessibility.mit.edu/
+  59. MIT Sites
+	file:///home/ygowda/mitgsu-anti/grad-union.mit.edu/overview/index.html
+  60. FAQ
+	https://sites.mit.edu/frequently-asked-questions/
+  61. Request a CampusPress Site
+	https://sites.mit.edu/?join-network=1
 ./grad-union.mit.edu/update-mit-gsu-ues-petition-add-fellows-current-bargaining-unit.html
 Link: [1]canonical
 
